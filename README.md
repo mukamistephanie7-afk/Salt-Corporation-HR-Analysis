@@ -11,10 +11,10 @@ actionable recommendations to HR leadership.
 - Power BI built an Interactive dashboard
 
 ## Key Findings
-- 39.2% attrition rate — nearly 3x the industry average
+- 39.2% attrition rate which is nearly 3x the industry average
 - 43.2% of employees are dissatisfied
 - Satisfied employees are 2.3x less likely to leave
-- Salary compression detected — high performers not financially rewarded
+- Salary compression detected where high performers  are not financially rewarded
 - Only 42.9% of employees enrolled in benefits
 
 ## Recommendations
